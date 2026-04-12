@@ -18,7 +18,7 @@
 // ---------------------------------------------------------
 // Configuration Parameters
 // NOTE: These values require tuning based on the specific
-// CPU architecture and system load (e.g., Ubuntu VM overhead).
+// CPU architecture and system load.
 // ---------------------------------------------------------
 #define CYCLES_PER_BIT 5000000 // Determines the transmission window duration
 #define THRESHOLD                                                              \
